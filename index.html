@@ -2,61 +2,84 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="ie=edge" http-equiv="x-ua-compatible">
+    <meta name="theme-color" content="#ff5000">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="style.css">
-    <title>Piletid sinu teekonnale</title>
+    <title>Pilet sinu teekonnale</title>
 </head>
-<body>
-    <header class="site-header">
-        <div >
-            <img class="logo" src="https://www.tpilet.ee/faefcacd5ccdb53759f9e93de0ceeb85.svg" alt="">
-        </div>
-        <nav>
-            <a href="" class="active"> Osta pilet</a>
-            <a href="">Sõiduplaanid</a>
-            <a href="">Pileti tagastamine</a>
-            <a href="">Ärikliendileping</a>
-            <a href="">Uudised</a>
-            <a href="">Info</a>
-        </nav>
-            <div class="header-right">
-                <span>12550</span>
-                <span>info@pilet.ee</span>
-            </div>
-            <div class="languages">
-                <a href="" class="active">ET</a>
-                <a href="">EN</a>
-                <a href="">RU</a>
-            </div>
+
+    <header class="pais">
+            <a href="#main-content" class="sisu"></a>
+            <a id="web-header-logo" class="logo" href="/index.html">
+                <span class="sr-only">Vii mind esilehele</span>
+            </a>
+            <nav class="header-nav" style="font-size: 1vw;">
+                <a style="font-size: 1vw;" class="osta2" href="">Osta pilet</a>
+                <a style="font-size: 1vw;" class="osta2">Sõiduplaanid</a>
+                <a style="font-size: 1vw;" class="osta2">Pileti tagastamine</a>
+                <a style="font-size: 1vw;" class="osta2">Ärikliendileping</a>
+                <a style="font-size: 1vw;" class="osta2">Uudised</a>
+                <a style="font-size: 1vw;" class="osta2">Info</a>
+            </nav>
+            <div class="nav-kont">
+                <address class="aadress" aria-label="Telefoninumber 12550">
+                    <img src="https://www.tpilet.ee/7c2e32b9ab80a770995a6a8ffc6d0478.svg" alt="">
+                        12550
+                    </a>
+                    <a href="mailto:info@pilet.ee" class="number">info@tpilet.ee</a>
+                </address>
+            </div>                     
     </header>
-    
-    <main class="hero">
-        <div class="search-box">
-            <h1>Osta bussipilet</h1>
-            <div class="tabs">
-                <button>ÜKS SUUND</button>
-                <button>EDASI TAGASI</button>
-            </div>
-            <form>
-                <input type="text" placeholder="Lähtepeatus">
-                <input type="text" placeholder="Sihtpeatus">
-                <input type="date" value="2025-09-19">
-                <button>OTSI REISE</button>
-            </form>
-            <div class="popular">
-                <h3>POPULAARSED SUUNAD</h3>
-                <ul>
-                    <li>Tallinn &gt; Tartu</li>
-                    <li>Tartu &gt; Tallinn</li>
-                    <li>Pärnu &gt; Tallinn</li>
-                    <li>Tallinn &gt; Narva</li>
-                    <li>Narva &gt; Tallinn</li>
-                    <li>Tallinn &gt; Viljandi</li>
-                    <li>Viljandi &gt; Tallinn</li>
-                    <li>Kuressaare &gt; Siganurme jaam</li>
-                </ul>
+
+<body>
+    <div id="root">
+        <div class="keha1">
+            <div class="blokk">
+                <div class="">
+                    <figure>
+                        <img loading="lazy" width="450" height="160" src="https://webcms.tpilet.ee/static/NB.png" alt="" class="wp-image-21605" srcset="https://webcms.tpilet.ee/static/NB.png 450w, https://webcms.tpilet.ee/static/NB-300x107.png 300w" sizes="(max-width: 450px) 100vw, 450px">
+                    </figure>
+                </div>
             </div>
         </div>
-    </main>
+        <div class="keskel">
+            <main role="main" class="hero">
+                 <h1 class="osta">Osta bussipilet</h1>
+                    <div class="search-box">
+                     <div class="tabs">
+                        <button>ÜKS SUUND</button>
+                        <button>EDASI TAGASI</button>
+                    </div>
+                    <form>
+                        <input type="text" placeholder="Lähtepeatus">
+                        <input type="text" placeholder="Sihtpeatus">
+                        <input type="date" value="">
+                        <button>OTSI REISE</button>
+                    </form>
+                    <div class="popular">
+                        <h3 class="SUUND">POPULAARSED SUUNAD</h3>
+                        <div class="suund2">
+                         <ul>
+                            <li>Tallinn &gt; Tartu</li>
+                            <li>Tartu &gt; Tallinn</li>
+                            <li>Pärnu &gt; Tallinn</li>
+                            <li>Tallinn &gt; Narva</li>
+                            <li>Narva &gt; Tallinn</li>
+                            <li>Tallinn &gt; Viljandi</li>
+                            <li>Viljandi &gt; Tallinn</li>
+                            <li>Kuressaare &gt; Siganurme</li>
+                        </ul>
+                                
+
+                            </div>
+
+                        </div>
+                        
+                    </div>
+                 </div>
+             </main>
+        </div>
+    </div>
 </body>
 </html>
